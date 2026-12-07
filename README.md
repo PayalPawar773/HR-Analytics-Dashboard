@@ -2,7 +2,7 @@
 
 Interactive Power BI dashboard built on 1,470 employee records to analyze employee attrition and find the factors behind it.
 
-![HR Analytics Dashboard](dashboard.png)
+![HR Analytics Dashboard](dashboard_preview.png)
 
 ## Tools Used
 Power BI, Power Query, DAX, Excel
